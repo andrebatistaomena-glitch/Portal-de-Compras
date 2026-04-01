@@ -1,0 +1,308 @@
+/* Integrações — Parte 10 */
+
+.cp-integPage {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  max-width: 1100px;
+}
+
+.cp-integHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.cp-integTitle {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 850;
+  color: var(--cp-navy-900);
+}
+
+.cp-integDesc {
+  margin: 8px 0 0;
+  font-size: 14px;
+  color: var(--cp-muted);
+  line-height: 1.55;
+  max-width: 720px;
+}
+
+.cp-integToast {
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: linear-gradient(90deg, rgba(13, 159, 142, 0.12), #fff);
+  border: 1px solid rgba(13, 159, 142, 0.35);
+  font-size: 13px;
+  font-weight: 700;
+  color: #0f766e;
+}
+
+.cp-integKpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 12px;
+}
+
+.cp-integKpi {
+  padding: 14px 16px;
+  border-radius: var(--cp-radius);
+  background: #fff;
+  border: 1px solid var(--cp-border);
+  box-shadow: var(--cp-shadow-sm);
+}
+
+.cp-integKpi--ok {
+  border-color: rgba(13, 159, 142, 0.35);
+  background: linear-gradient(135deg, #f0fdfa, #fff);
+}
+
+.cp-integKpi--warn {
+  border-color: rgba(245, 158, 11, 0.45);
+  background: linear-gradient(135deg, #fffbeb, #fff);
+}
+
+.cp-integKpi--muted {
+  opacity: 0.92;
+}
+
+.cp-integKpiVal {
+  display: block;
+  font-size: 26px;
+  font-weight: 900;
+  color: var(--cp-navy-900);
+  line-height: 1.1;
+}
+
+.cp-integKpiLbl {
+  font-size: 11px;
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--cp-muted);
+}
+
+.cp-integFilters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 14px 16px;
+  border-radius: var(--cp-radius);
+  border: 1px solid var(--cp-border);
+  background: #fff;
+  box-shadow: var(--cp-shadow-sm);
+}
+
+.cp-integField {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--cp-muted);
+}
+
+.cp-integInput {
+  min-width: 220px;
+  height: 40px;
+  border-radius: 12px;
+  border: 1px solid var(--cp-border);
+  padding: 0 12px;
+  font-size: 13px;
+  font-family: inherit;
+  outline: none;
+}
+
+.cp-integInput:focus {
+  border-color: #94a3b8;
+  box-shadow: 0 0 0 3px rgba(223, 106, 24, 0.12);
+}
+
+.cp-integGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 14px;
+}
+
+.cp-integCard {
+  border-radius: var(--cp-radius);
+  border: 1px solid var(--cp-border);
+  background: #fff;
+  box-shadow: var(--cp-shadow-sm);
+  padding: 16px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-top: 4px solid #94a3b8;
+}
+
+.cp-integCard--ok {
+  border-top-color: #0d9f8e;
+}
+
+.cp-integCard--warn {
+  border-top-color: #f59e0b;
+}
+
+.cp-integCard--bad {
+  border-top-color: #dc2626;
+}
+
+.cp-integCard--planned {
+  border-top-color: #64748b;
+  background: linear-gradient(180deg, #f8fafc 0%, #fff 40%);
+}
+
+.cp-integCardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.cp-integCat {
+  font-size: 10px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--cp-muted);
+}
+
+.cp-integStatus {
+  font-size: 11px;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.cp-integCard--ok .cp-integStatus {
+  background: rgba(13, 159, 142, 0.15);
+  color: #0f766e;
+}
+
+.cp-integCard--warn .cp-integStatus {
+  background: rgba(245, 158, 11, 0.2);
+  color: #b45309;
+}
+
+.cp-integCardTitle {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 850;
+  color: var(--cp-navy-900);
+}
+
+.cp-integCardDesc {
+  margin: 0;
+  font-size: 13px;
+  color: #475569;
+  line-height: 1.45;
+}
+
+.cp-integMeta {
+  margin: 4px 0 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 12px;
+  font-size: 12px;
+}
+
+.cp-integMeta dt {
+  margin: 0;
+  font-weight: 750;
+  color: #94a3b8;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.cp-integMeta dd {
+  margin: 2px 0 0;
+  font-weight: 650;
+  color: var(--cp-navy-900);
+}
+
+.cp-integMetaFull {
+  grid-column: 1 / -1;
+}
+
+.cp-integHint {
+  font-family: ui-monospace, monospace;
+  font-size: 11px;
+  word-break: break-all;
+  color: #475569;
+}
+
+.cp-integCardActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 8px;
+}
+
+.cp-integEmpty {
+  text-align: center;
+  color: var(--cp-muted);
+  padding: 20px;
+  margin: 0;
+}
+
+.cp-integArch {
+  margin-top: 8px;
+  padding: 18px 20px;
+  border-radius: var(--cp-radius);
+  border: 1px dashed var(--cp-border);
+  background: #fafbfc;
+}
+
+.cp-integArchTitle {
+  margin: 0 0 10px;
+  font-size: 14px;
+  font-weight: 850;
+  color: var(--cp-navy-900);
+}
+
+.cp-integArchList {
+  margin: 0;
+  padding-left: 18px;
+  color: #475569;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.cp-btn {
+  border: none;
+  border-radius: 12px;
+  padding: 10px 16px;
+  font-weight: 750;
+  font-size: 13px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.cp-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.cp-btn--primary {
+  background: linear-gradient(180deg, var(--cp-orange-500), var(--cp-orange-600));
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(194, 78, 15, 0.35);
+}
+
+.cp-btn--primary:not(:disabled):hover {
+  filter: brightness(1.03);
+}
+
+.cp-btn--ghost {
+  background: #fff;
+  color: var(--cp-navy-900);
+  border: 1px solid var(--cp-border);
+}

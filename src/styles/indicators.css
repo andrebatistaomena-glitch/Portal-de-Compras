@@ -1,0 +1,206 @@
+/* Indicadores — Parte 7 */
+
+.cp-indPage {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.cp-indHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.cp-indTitle {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 850;
+  color: var(--cp-navy-900);
+}
+
+.cp-indDesc {
+  margin: 6px 0 0;
+  font-size: 14px;
+  color: var(--cp-muted);
+  max-width: 720px;
+  line-height: 1.5;
+}
+
+.cp-indDesc code {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.cp-indPeriodBar {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 4px;
+  border-radius: 12px;
+  background: #e8ecf3;
+  border: 1px solid var(--cp-border);
+}
+
+.cp-indPeriodBtn {
+  border: none;
+  background: transparent;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 750;
+  color: var(--cp-muted);
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.cp-indPeriodBtn--active {
+  background: #fff;
+  color: var(--cp-navy-900);
+  box-shadow: var(--cp-shadow-sm);
+}
+
+.cp-indPeriodHint {
+  margin: 0;
+  font-size: 13px;
+  color: var(--cp-muted);
+}
+
+.cp-indKpiGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+@media (max-width: 1100px) {
+  .cp-indKpiGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .cp-indKpiGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.cp-indKpi {
+  padding: 14px 16px;
+  border-radius: var(--cp-radius);
+  border: 1px solid var(--cp-border);
+  background: linear-gradient(180deg, #fff 0%, #f8fafc 100%);
+  box-shadow: var(--cp-shadow-sm);
+}
+
+.cp-indKpi--accent {
+  border-color: rgba(10, 31, 60, 0.18);
+  background: linear-gradient(180deg, #f0f4fa 0%, #fff 100%);
+}
+
+.cp-indKpi--warn {
+  border-color: rgba(245, 158, 11, 0.35);
+  background: linear-gradient(180deg, #fffbeb 0%, #fff 100%);
+}
+
+.cp-indKpi--wide {
+  grid-column: span 2;
+}
+
+@media (max-width: 1100px) {
+  .cp-indKpi--wide {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 520px) {
+  .cp-indKpi--wide {
+    grid-column: span 1;
+  }
+}
+
+.cp-indKpiLabel {
+  display: block;
+  font-size: 11px;
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--cp-muted);
+}
+
+.cp-indKpiVal {
+  display: block;
+  margin-top: 6px;
+  font-size: 22px;
+  font-weight: 900;
+  color: var(--cp-navy-900);
+  line-height: 1.15;
+}
+
+.cp-indKpiDual {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px;
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.cp-indPos {
+  font-weight: 750;
+  color: #15803d;
+}
+
+.cp-indNeg {
+  font-weight: 750;
+  color: #b91c1c;
+}
+
+.cp-indSep {
+  color: #cbd5e1;
+}
+
+.cp-indCharts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+@media (max-width: 1000px) {
+  .cp-indCharts {
+    grid-template-columns: 1fr;
+  }
+}
+
+.cp-indChartCard {
+  border: 1px solid var(--cp-border);
+  border-radius: var(--cp-radius);
+  background: #fff;
+  box-shadow: var(--cp-shadow-sm);
+  overflow: hidden;
+}
+
+.cp-indChartCard--full {
+  grid-column: 1 / -1;
+}
+
+.cp-indChartTitle {
+  margin: 0;
+  padding: 12px 16px 8px;
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--cp-navy-900);
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.cp-indChartInner {
+  width: 100%;
+  height: 280px;
+  padding: 8px 8px 4px;
+}
+
+.cp-indChartInner--short {
+  height: 220px;
+}

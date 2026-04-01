@@ -1,0 +1,10 @@
+Coloque aqui o ficheiro do logo com o nome:
+
+  certa-procurement-logo.png
+
+O sidebar carrega automaticamente /branding/certa-procurement-logo.png
+
+Dica Windows: se o nome ficar "certa-procurement-logo.png.png", no Explorador
+ative "Ver > Extensões de nome de ficheiro" e remova o ".png" duplicado.
+
+(Recomendado: PNG com fundo transparente ou o mesmo fundo escuro da sidebar.)

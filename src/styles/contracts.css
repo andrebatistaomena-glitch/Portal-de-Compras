@@ -1,0 +1,474 @@
+/* Contratos — Parte 6 */
+
+.cp-ctPage {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cp-ctHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.cp-ctTitle {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 850;
+  color: var(--cp-navy-900);
+}
+
+.cp-ctDesc {
+  margin: 6px 0 0;
+  font-size: 14px;
+  color: var(--cp-muted);
+  max-width: 760px;
+  line-height: 1.5;
+}
+
+.cp-ctKpiRow {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+@media (max-width: 1000px) {
+  .cp-ctKpiRow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.cp-ctKpi {
+  padding: 14px 16px;
+  border-radius: var(--cp-radius);
+  border: 1px solid var(--cp-border);
+  background: linear-gradient(180deg, #fff 0%, #f8fafc 100%);
+  box-shadow: var(--cp-shadow-sm);
+}
+
+.cp-ctKpi--warn {
+  border-color: rgba(245, 158, 11, 0.4);
+  background: linear-gradient(180deg, #fffbeb 0%, #fff 100%);
+}
+
+.cp-ctKpi--bad {
+  border-color: rgba(220, 38, 38, 0.3);
+  background: linear-gradient(180deg, #fff1f2 0%, #fff 100%);
+}
+
+.cp-ctKpiLabel {
+  display: block;
+  font-size: 11px;
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--cp-muted);
+}
+
+.cp-ctKpiVal {
+  display: block;
+  margin-top: 6px;
+  font-size: 20px;
+  font-weight: 900;
+  color: var(--cp-navy-900);
+  line-height: 1.2;
+}
+
+.cp-ctKpi--warn .cp-ctKpiVal {
+  color: #b45309;
+}
+
+.cp-ctKpi--bad .cp-ctKpiVal {
+  color: #b91c1c;
+}
+
+.cp-ctFilters {
+  padding: 14px 16px;
+  border-radius: var(--cp-radius);
+  border: 1px solid var(--cp-border);
+  background: #fff;
+  box-shadow: var(--cp-shadow-sm);
+}
+
+.cp-ctFiltersGrid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 12px;
+  align-items: end;
+}
+
+@media (max-width: 768px) {
+  .cp-ctFiltersGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.cp-ctField {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--cp-muted);
+}
+
+.cp-ctInput {
+  height: 40px;
+  border-radius: 12px;
+  border: 1px solid var(--cp-border);
+  padding: 0 12px;
+  font-size: 13px;
+  font-family: inherit;
+  outline: none;
+}
+
+.cp-ctInput:focus {
+  border-color: #94a3b8;
+  box-shadow: 0 0 0 3px rgba(223, 106, 24, 0.12);
+}
+
+.cp-ctCheck {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 650;
+  color: #475569;
+  cursor: pointer;
+  grid-column: 1 / -1;
+}
+
+.cp-ctTableCard {
+  border: 1px solid var(--cp-border);
+  border-radius: var(--cp-radius);
+  background: #fff;
+  box-shadow: var(--cp-shadow-sm);
+  overflow: hidden;
+}
+
+.cp-ctTableToolbar {
+  padding: 10px 14px;
+  border-bottom: 1px solid #f1f5f9;
+  background: #fafbfc;
+}
+
+.cp-ctCount {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--cp-muted);
+}
+
+.cp-ctTableWrap {
+  overflow: auto;
+}
+
+.cp-ctTable {
+  width: 100%;
+  min-width: 920px;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.cp-ctTable th {
+  text-align: left;
+  padding: 10px 12px;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--cp-muted);
+  background: #f8fafc;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.cp-ctTable td {
+  padding: 12px;
+  border-bottom: 1px solid #f1f5f9;
+  vertical-align: middle;
+  color: #334155;
+}
+
+.cp-ctRow {
+  cursor: pointer;
+  transition: background 0.12s ease;
+}
+
+.cp-ctRow:hover {
+  background: #f8fafc;
+}
+
+.cp-ctRow--alert {
+  background: rgba(255, 251, 235, 0.85);
+}
+
+.cp-ctRow--alert:hover {
+  background: rgba(255, 251, 235, 1);
+}
+
+.cp-ctRow--late {
+  background: rgba(254, 242, 242, 0.65);
+}
+
+.cp-ctNum {
+  font-weight: 800;
+  color: var(--cp-navy-900);
+  margin-right: 8px;
+}
+
+.cp-ctPillAlert {
+  display: inline-flex;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 9px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  background: rgba(245, 158, 11, 0.2);
+  color: #b45309;
+  border: 1px solid rgba(245, 158, 11, 0.45);
+  vertical-align: middle;
+}
+
+.cp-ctLate {
+  font-weight: 900;
+  color: #b91c1c;
+}
+
+.cp-ctEmpty {
+  padding: 20px;
+  text-align: center;
+  color: var(--cp-muted);
+  margin: 0;
+}
+
+/* Badges */
+.cp-ctBadge {
+  display: inline-flex;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 800;
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+
+.cp-ctBadge--ok {
+  background: #ecfdf3;
+  color: #15803d;
+  border-color: #bbf7d0;
+}
+.cp-ctBadge--warn {
+  background: #fffbeb;
+  color: #b45309;
+  border-color: #fde68a;
+}
+.cp-ctBadge--danger {
+  background: #fff7ed;
+  color: #c2410c;
+  border-color: #fed7aa;
+}
+.cp-ctBadge--bad {
+  background: #fef2f2;
+  color: #b91c1c;
+  border-color: #fecaca;
+}
+.cp-ctBadge--muted {
+  background: #f1f5f9;
+  color: #64748b;
+  border-color: #e2e8f0;
+}
+
+/* Drawer */
+.cp-ctScrim {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  border: none;
+  margin: 0;
+  padding: 0;
+  background: rgba(15, 23, 42, 0.45);
+  cursor: pointer;
+}
+
+.cp-ctDrawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 90;
+  width: min(480px, 100%);
+  height: 100vh;
+  background: #fff;
+  box-shadow: -12px 0 40px rgba(15, 23, 42, 0.12);
+  display: flex;
+  flex-direction: column;
+}
+
+.cp-ctDrawerHead {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.cp-ctDrawerKicker {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--cp-muted);
+}
+
+.cp-ctDrawerTitle {
+  margin: 4px 0 0;
+  font-size: 20px;
+  font-weight: 900;
+  color: var(--cp-navy-900);
+}
+
+.cp-ctDrawerSub {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: var(--cp-muted);
+}
+
+.cp-ctDrawerClose {
+  border: none;
+  background: #f1f5f9;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  font-size: 22px;
+  cursor: pointer;
+  color: #64748b;
+}
+
+.cp-ctDrawerBody {
+  padding: 0 18px 24px;
+  overflow: auto;
+  flex: 1;
+}
+
+.cp-ctAlertBanner {
+  margin: 16px 0;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(245, 158, 11, 0.45);
+  background: linear-gradient(180deg, #fffbeb 0%, #fff 100%);
+  font-size: 13px;
+  color: #78350f;
+  line-height: 1.45;
+}
+
+.cp-ctAlertBanner strong {
+  display: block;
+  margin-bottom: 6px;
+  color: #92400e;
+}
+
+.cp-ctSection {
+  padding: 16px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.cp-ctH3 {
+  margin: 0 0 10px;
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--cp-muted);
+}
+
+.cp-ctDl {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 14px;
+  margin: 0;
+}
+
+.cp-ctDl > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.cp-ctDlFull {
+  grid-column: 1 / -1;
+}
+
+.cp-ctDl dt {
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #94a3b8;
+}
+
+.cp-ctDl dd {
+  margin: 0;
+  font-size: 13px;
+  color: #0f172a;
+  font-weight: 650;
+}
+
+.cp-ctObs {
+  margin: 12px 0 0;
+  font-size: 13px;
+  color: #475569;
+  line-height: 1.45;
+}
+
+.cp-ctHint {
+  margin: 0 0 12px;
+  font-size: 12px;
+  color: var(--cp-muted);
+  line-height: 1.45;
+}
+
+.cp-ctRenewGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+@media (max-width: 420px) {
+  .cp-ctRenewGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.cp-ctRenewBtn {
+  border: 1px solid var(--cp-border);
+  border-radius: 12px;
+  padding: 10px 8px;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  font-family: inherit;
+  background: #fff;
+  color: var(--cp-navy-900);
+  transition:
+    background 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.cp-ctRenewBtn:hover {
+  background: #f8fafc;
+}
+
+.cp-ctRenewBtn--on {
+  border-color: rgba(223, 106, 24, 0.55);
+  background: rgba(223, 106, 24, 0.1);
+  color: var(--cp-navy-900);
+}
+
+.cp-ctMailNote {
+  margin: 12px 0 0;
+  font-size: 12px;
+  color: #64748b;
+  line-height: 1.45;
+}

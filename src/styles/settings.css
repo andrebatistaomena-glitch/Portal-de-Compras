@@ -1,0 +1,158 @@
+/* Configurações — Parte 11 */
+
+.cp-setPage {
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.cp-setHeader {
+  margin-bottom: 4px;
+}
+
+.cp-setTitle {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 850;
+  color: var(--cp-navy-900);
+}
+
+.cp-setDesc {
+  margin: 8px 0 0;
+  font-size: 14px;
+  color: var(--cp-muted);
+  line-height: 1.55;
+  max-width: 720px;
+}
+
+.cp-setBanner {
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: linear-gradient(90deg, rgba(223, 106, 24, 0.12), #fff);
+  border: 1px solid rgba(223, 106, 24, 0.35);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--cp-orange-800);
+}
+
+.cp-setForm {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cp-setSection {
+  padding: 18px 20px;
+  border-radius: var(--cp-radius);
+  border: 1px solid var(--cp-border);
+  background: #fff;
+  box-shadow: var(--cp-shadow-sm);
+}
+
+.cp-setSectionTitle {
+  margin: 0 0 6px;
+  font-size: 15px;
+  font-weight: 850;
+  color: var(--cp-navy-900);
+}
+
+.cp-setSectionHint {
+  margin: 0 0 14px;
+  font-size: 12px;
+  color: var(--cp-muted);
+  line-height: 1.45;
+}
+
+.cp-setGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.cp-setField {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--cp-muted);
+}
+
+.cp-setInput {
+  height: 42px;
+  border-radius: 12px;
+  border: 1px solid var(--cp-border);
+  padding: 0 12px;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  color: var(--cp-navy-900);
+}
+
+.cp-setInput:focus {
+  border-color: #94a3b8;
+  box-shadow: 0 0 0 3px rgba(223, 106, 24, 0.12);
+}
+
+.cp-setChecks {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cp-setCheck {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 650;
+  color: #334155;
+  cursor: pointer;
+  line-height: 1.4;
+}
+
+.cp-setCheck input {
+  margin-top: 3px;
+  accent-color: var(--cp-orange-600);
+}
+
+.cp-setCheck--solo {
+  grid-column: 1 / -1;
+  align-items: center;
+}
+
+.cp-setActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 8px;
+}
+
+.cp-btn {
+  border: none;
+  border-radius: 12px;
+  padding: 10px 20px;
+  font-weight: 750;
+  font-size: 13px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.cp-btn--primary {
+  background: linear-gradient(180deg, var(--cp-orange-500), var(--cp-orange-600));
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(194, 78, 15, 0.35);
+}
+
+.cp-btn--primary:hover {
+  filter: brightness(1.03);
+}
+
+.cp-btn--ghost {
+  background: #fff;
+  color: var(--cp-navy-900);
+  border: 1px solid var(--cp-border);
+}
